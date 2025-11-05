@@ -1,0 +1,21 @@
+# Google Gemini API 依赖包
+
+# Google AI Studio API (推荐新手)
+google-generativeai>=0.3.0
+
+# Google Cloud Vertex AI (企业级，可选)
+# google-cloud-aiplatform>=1.38.0
+
+# 图像处理
+pillow>=9.0.0
+
+# 如果需要与FG-CLIP 2集成
+# transformers>=4.35.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# 如果需要Milvus向量检索
+# pymilvus>=2.3.0
+
+# 工具类
+# python-dotenv>=1.0.0  # 环境变量管理
